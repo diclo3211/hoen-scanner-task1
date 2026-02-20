@@ -1,38 +1,38 @@
 [
   {
-    "city": "shaleport",
+    "city": "London",
     "title": "Aquarius Landing"
   },
   {
-    "city": "shaleport",
+    "city": "Paris",
     "title": "Beachbound hostel"
   },
   {
-    "city": "shaleport",
+    "city": "NewYork",
     "title": "The Spritz"
   },
   {
-    "city": "petalborough",
+    "city": "Canada",
     "title": "Garden Cottage"
   },
   {
-    "city": "petalborough",
+    "city": "ChiangMai",
     "title": "Hillside Inn"
   },
   {
-    "city": "rustburg",
+    "city": "Bangkok",
     "title": "Cozy Burgs Bed and Breakfast"
   },
   {
-    "city": "rustburg",
+    "city": "Yangon",
     "title": "Crusty Crone Inn"
   },
   {
-    "city": "rustburg",
+    "city": "Singapore",
     "title": "The Idle Crumb Hotel"
   },
   {
-    "city": "rustburg",
+    "city": "Dubai",
     "title": "The Shack"
   }
 ]
